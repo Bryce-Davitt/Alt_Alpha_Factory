@@ -1,0 +1,12 @@
+praw
+pytrends
+textblob
+pandas
+numpy
+streamlit
+matplotlib
+sqlalchemy
+scikit-learn
+requests
+beautifulsoup4 
+yfinance 
